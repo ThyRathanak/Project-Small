@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <link rel="stylesheet" href="./src/output.css">
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+   <!-- link aos animetion -->
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body class="bg-green-950 text-white ">
+   <!-- header -->
+   <header class="w-full h-40 sticky z-50 top-0 font-sans shadow-xl bg-red-500">
+      <!-- navbar top -->
+      <nav class="w-full h-[30%] flex px-0 md:px-40 bg-green-900">
+         <div class="w-full justify-center flex items-center h-full">
+            <h2 class="text-white text-xl">Welcome to My website</h2>
+         </div>
+      </nav>
+
+      <!-- navbar bottom -->
+      <nav class="w-full flex h-[70%] lg:px-40 md:px-20 px-4 bg-green-950 relative">
+         <!-- nav logo -->
+         <div class="lg:w-[40%] w-[50%] flex items-center md:text-4xl text-xl font-bold h-full text-white">
+            <h1>ZARA SHOP</h1>
+         </div>
+
+         <!-- nav menu desktop -->
+         <ul class="lg:flex hidden h-full justify-around items-center lg:w-[60%] text-white">
+            <li><a class="text-xl font-bold hover:text-yellow-500 transition-all" href="#home">Home</a></li>
+            <li><a class="text-xl font-bold hover:text-yellow-500 transition-all" href="#services">Services</a></li>
+            <li><a class="text-xl font-bold hover:text-yellow-500 transition-all" href="#about">About</a></li>
+            <li><a class="text-xl font-bold hover:text-yellow-500 transition-all" href="#popular">Popular</a></li>
+            <li><a class="text-xl font-bold hover:text-yellow-500 transition-all" href="#review">Review</a></li>
+         </ul>
+
+         <!-- Hamburger Icon -->
+         <div class="flex justify-end items-center lg:hidden w-[50%] cursor-pointer h-full text-white text-3xl z-50">
+            <i class="fa-solid fa-bars" id="hamburgeri"></i>
+         </div>
+
+         <!-- Mobile Menu -->
+         <ul id="mobile-menu"
+            class="absolute top-full right-0 bg-green-950 w-[200px] text-white p-4 space-y-3 transform translate-x-full transition-transform duration-300 ease-in-out lg:hidden z-40">
+            <li><a class="block font-bold hover:text-yellow-400" href="#home">Home</a></li>
+            <li><a class="block font-bold hover:text-yellow-400" href="#services">Services</a></li>
+            <li><a class="block font-bold hover:text-yellow-400" href="#about">About</a></li>
+            <li><a class="block font-bold hover:text-yellow-400" href="#popular">Popular</a></li>
+            <li><a class="block font-bold hover:text-yellow-400" href="#review">Review</a></li>
+            <li class="text-right"><button id="closeMobile" class="text-xl"><i class="fa-solid fa-xmark"></i></button>
+            </li>
+         </ul>
+      </nav>
+   </header>
+
+   <!--section home  -->
+   <section id="home" class="px-20 md:py-28 relative scroll-mt-20 ">
+      <div class="container">
+         <!-- blob 1 -->
+         <div
+            class="w-64 h-64 bg-green-700 rounded-full blur-3xl -z-10 opacity-40 absolute top-1/2 left-1/2 transform -translate-1/2 -translate-y-1/2">
+
+         </div>
+         <!-- blob 2-->
+         <div class="w-64 h-64 bg-green-700 rounded-full blur-3xl -z-10 opacity-40 absolute right-0 bottom-0">
+
+         </div>
+         <div class="flex flex-col items-center gap-5 lg:flex-row">
+            <!-- content -->
+            <div>
+               <div class="w-full space-y-5 lg:w-1/2">
+                  <h1 class="text-3xl md:text-4xl xl:text-5xl font-bold mt-20 md:mt-10">
+                     <span class="text-yellow-500">Plants</span> make a
+                     <br> positive <span class="text-yellow-500">impect</span> on
+                     <br> your enviroment
+                  </h1>
+                  <p class="text-slate-300 ">
+                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus sed quidem soluta et tempora
+                     quod?
+                     Esse officia perspiciatis voluptates asperiores.
+                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus sed quidem soluta et tempora
+                     quod?
+                     Esse officia perspiciatis voluptates asperiores.
+                  </p>
+                  <div class="flex flex-col gap-2 sm:flex-row md:gap-4 lg:pt5 xl:pt-10">
+                     <button
+                        class="boder border-yellow bg-yellow-500 rounded-md px-5 py-2 transition duration-300 hover:opacity-90">
+                        <span class="font-bold">Shop Now</span>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                     </button>
+                     <button
+                        class="boder border-yellow bg-yellow-500 rounded-md px-5 py-2 transition duration-300 hover:opacity-90">
+                        <span class="font-bold">Know More</span>
+                        <i class="fa-solid fa-square-caret-down"></i>
+                     </button>
+                  </div>
+                  <p class="text-xs text-slate-300">
+                     You will get 30-days free trial.
+                  </p>
+                  <div class="flex items-center gap-5 text-lg lg:pt-10">
+                     <i
+                        class="fa-brands fa-facebook text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                     <i
+                        class="fa-brands fa-square-x-twitter text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                     <i
+                        class="fa-brands fa-square-instagram text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                     <i
+                        class="fa-brands fa-linkedin text-slate-300 hover:text-yellow-500 duration-300 cursor-pointer"></i>
+                  </div>
+               </div>
+            </div>
+            <!-- image -->
+            <div class="w-full relative lg:w-1/2 ">
+               <img src="./picture/p1.png" alt="home_image">
+               <!-- leaf -->
+               <div class="absolute -top-10 right-0 opacity-30 animate-pulse duration-200 xl:top-5">
+                  <i class="fa-solid fa-leaf text-6xl text-yellow-500"></i>
+               </div>
+               <!-- flower -->
+               <div class="absolute bottom-0 left-0 opacity-30 animate-pulse duration-200 xl:bottom-12">
+                  <i class="fa-solid fa-spa text-6xl text-yellow-500"></i>
+               </div>
+               <!-- plant -->
+               <div class="hidden absolute -top-10 -left-5 opacity-30 lg:block animate-pulse duration-200">
+                  <i class="fa-solid fa-tree text-6xl text-yellow-500"></i>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!-- section services -->
+   <section id="services" class="bg-white text-green-900 py-20 scroll-mt-40 ">
+      <div>
+         <div class="w-full px-4 grid grid-clos-1 gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <!-- card 1 -->
+            <div
+               class="border border-green-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover:-translate-y-1 duration-300 space-y-5">
+               <div class="flex items-center gap-5">
+                  <i class="fa-solid fa-truck text-3xl md:text-4xl xl:text-5xl"></i>
+                  <p class="md:text-lg font-bold">
+                     Fast <br> Delivery
+                  </p>
+               </div>
+               <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta.
+               </p>
+            </div>
+            <!-- card 2 -->
+            <div
+               class="border border-green-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover:-translate-y-1 duration-300 space-y-5">
+               <div class="flex items-center gap-5">
+                  <i class="fa-solid fa-headphones text-3xl md:text-4xl xl:text-5xl"></i>
+                  <p class="md:text-lg font-bold">
+                     Great Customer <br> Service
+                  </p>
+               </div>
+               <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta.
+               </p>
+            </div>
+            <!-- card  3-->
+            <div
+               class="border border-green-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover:-translate-y-1 duration-300 space-y-5">
+               <div class="flex items-center gap-5">
+                  <i class="fa-solid fa-seedling text-3xl md:text-4xl xl:text-5xl"></i>
+                  <p class="md:text-lg font-bold">
+                     Original <br> Plants
+                  </p>
+               </div>
+               <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta.
+               </p>
+            </div>
+            <!-- card 4 -->
+            <div
+               class="border border-green-900 p-5 cursor-pointer rounded-md hover:shadow-2xl hover:-translate-y-1 duration-300 space-y-5">
+               <div class="flex items-center gap-5">
+                  <i class="fa-solid fa-circle-dollar-to-slot text-3xl md:text-4xl xl:text-5xl"></i>
+                  <p class="md:text-lg font-bold">
+                     Affordale <br> Price
+                  </p>
+               </div>
+               <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta.
+               </p>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!-- section about us -->
+   <section id="about" class="relative overflow-hidden p-4 scroll-mt-40 ">
+      <div class="absolute -top-8 -right-12 opacity-50">
+         <img src="./picture/p5.png" alt="left-image" class="w-40 md:w-52 xl:w-64">
+      </div>
+      <div class="flex flex-col items-center gap-3 text-center m-10 md:mb-20 md:mt-20">
+         <h2 class="text-yellow-500 text-2xl md:text-3xl xl:text-4xl font-bold mt-[100px]">About Us</h2>
+         <p class="max-w-2xl">Follow instruction for more</p>
+      </div>
+      <div class="space-y-10 xl:space-y-0">
+         <!-- item 1 -->
+         <div class="flex flex-col items-center lg:flex-row gap-5 ">
+            <!-- image -->
+            <div class="w-full lg:w-1/2">
+               <img src="./picture/p2.webp" alt="about-image" class="w-full sm:w-2/3 lg:w-full xl:w-2/3 mx-auto">
+            </div>
+            <!-- content -->
+            <div class="w-full lg:1/2">
+               <div class="space-y-5">
+                  <h3 class="text-xl md:text-2xl xl:text-3xl">
+                     Make your <span class="text-yellow-500">organic</span>
+                     <br> garden
+                  </h3>
+                  <p class="text-slate-300">
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae?
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae?
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae?
+                  </p>
+               </div>
+            </div>
+         </div>
+         <!-- item 2 -->
+         <div class="flex flex-col items-center lg:flex-row-reverse gap-5 ">
+            <!-- image -->
+            <div class="w-full lg:w-1/2">
+               <img src="./picture/p9.png" alt="about-image" class="w-full sm:w-2/3 lg:w-full xl:w-2/3 mx-auto">
+            </div>
+            <!-- content -->
+            <div class="w-full lg:1/2">
+               <div class="space-y-5">
+                  <h3 class="text-xl md:text-2xl xl:text-3xl">
+                     Come with us <span class="text-yellow-500">grow up</span>
+                     <br> your plant
+                  </h3>
+                  <p class="text-slate-300">
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae?
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae?
+                     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Beatae?
+                  </p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!--section popular  -->
+   <section id="popular" class="bg-green-900 p-5 scroll-mt-40 ">
+      <div class="flex flex-col items-center gap-3 text-center mb-40 ">
+         <h2 class="text-yellow-500 text-2xl md:text-3xl xl:text-4xl font-bold">Your Choice Plant</h2>
+         <p class="max-w-2xl">Follow instruction for more</p>
+      </div>
+      <div class="w-full grid grid-cols-1 gap-x-8 gap-y-36 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+         <!-- card 1 -->
+         <div class="bg-green-950 p-10 pt-24 rounded-md relative">
+            <img src="./picture/p1.png" alt="popular-image"
+               class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500 hover:-top-8">
+            <p>Nephrolepis exaltata</p>
+            <h3>Boston Fern</h3>
+            <div class="text-yellow-500 text-xs py-3">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star-half-stroke"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+            </div>
+            <div class="flex items-center justify-between">
+               <p class="text-xl">$5</p>
+               <button class="bg-yellow-500 px-2 py-1 rounded-sm text-xl">
+                  <i class="fa-solid fa-cart-shopping"></i>
+               </button>
+            </div>
+         </div>
+         <!-- card 2 -->
+         <div class="bg-green-950 p-10 pt-24 rounded-md relative">
+            <img src="./picture/p7.png" alt="popular-image"
+               class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500 hover:-top-8">
+            <p>Ficus elastica</p>
+            <h3>Rubber Plant</h3>
+            <div class="text-yellow-500 text-xs py-3">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star-half-stroke"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+            </div>
+            <div class="flex items-center justify-between">
+               <p class="text-xl">$5</p>
+               <button class="bg-yellow-500 px-2 py-1 rounded-sm text-xl">
+                  <i class="fa-solid fa-cart-shopping"></i>
+               </button>
+            </div>
+         </div>
+         <!-- card 3 -->
+         <div class="bg-green-950 p-10 pt-24 rounded-md relative">
+            <img src="./picture/p3.png" alt="popular-image"
+               class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500 hover:-top-8">
+            <p>Spanthiphy wallisii</p>
+            <h3>Peace Lify</h3>
+            <div class="text-yellow-500 text-xs py-3">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star-half-stroke"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+            </div>
+            <div class="flex items-center justify-between">
+               <p class="text-xl">$5</p>
+               <button class="bg-yellow-500 px-2 py-1 rounded-sm text-xl">
+                  <i class="fa-solid fa-cart-shopping"></i>
+               </button>
+            </div>
+         </div>
+         <!-- card 4 -->
+         <div class="bg-green-950 p-10 pt-24 rounded-md relative">
+            <img src="./picture/p9.png" alt="popular-image"
+               class="w-56 absolute -top-5 left-1/2 transform -translate-x-1/2 -translate-y-1/2 duration-500 hover:-top-8">
+            <p>Adenium obesum</p>
+            <h3>Desert Rose</h3>
+            <div class="text-yellow-500 text-xs py-3">
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star"></i>
+               <i class="fa-solid fa-star-half-stroke"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+               <i class="fa-regular fa-star text-gray-400"></i>
+            </div>
+            <div class="flex items-center justify-between">
+               <p class="text-xl">$5</p>
+               <button class="bg-yellow-500 px-2 py-1 rounded-sm text-xl">
+                  <i class="fa-solid fa-cart-shopping"></i>
+               </button>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!-- section review -->
+   <section id="review" class="mt-17 pb-20 mb-10 scroll-mt-40 ">
+      <div class="flex flex-col items-center gap-3 text-center mb-20 ">
+         <h2 class="text-yellow-500 text-2xl md:text-3xl xl:text-4xl font-bold">Customer Review</h2>
+         <p class="max-w-2xl">Follow instruction for more</p>
+      </div>
+      <div class="">
+         <div class="px-8 py-10 swiper ">
+            <ul class="swiper-wrapper">
+               <!-- imade 1 -->
+               <li class="swiper-slide m-2">
+                  <div class="flex flex-col gap-5 bg-green-900 rounded-md p-6">
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet minima quia
+                        atque quos aperiam consequatur ut praesentium facere repudiandae ab.
+                     </p>
+                     <div class="flex items-center">
+                        <img src="./picture/im1.png" alt="im1" class="w-12 h-12 rounded-full">
+                        <div class="ml-2">
+                           <p class="text-yellow-500 uppercase ">John Atomic</p>
+                           <p>Designer</p>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-4xl ml-auto"></i>
+                     </div>
+                  </div>
+               </li>
+               <!-- imade 2 -->
+               <li class="swiper-slide m-2">
+                  <div class="flex flex-col gap-5 bg-green-900 rounded-md p-6">
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet minima quia
+                        atque quos aperiam consequatur ut praesentium facere repudiandae ab.
+                     </p>
+                     <div class="flex items-center">
+                        <img src="./picture/im2.png" alt="im1" class="w-12 h-12 rounded-full">
+                        <div class="ml-2">
+                           <p class="text-yellow-500 uppercase ">John Atomic</p>
+                           <p>Designer</p>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-4xl ml-auto"></i>
+                     </div>
+                  </div>
+               </li>
+               <!-- imade 3 -->
+               <li class="swiper-slide m-2">
+                  <div class="flex flex-col gap-5 bg-green-900 rounded-md p-6">
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet minima quia
+                        atque quos aperiam consequatur ut praesentium facere repudiandae ab.
+                     </p>
+                     <div class="flex items-center">
+                        <img src="./picture/im3.png" alt="im1" class="w-12 h-12 rounded-full">
+                        <div class="ml-2">
+                           <p class="text-yellow-500 uppercase ">John Atomic</p>
+                           <p>Designer</p>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-4xl ml-auto"></i>
+                     </div>
+                  </div>
+               </li>
+               <!-- imade 4 -->
+               <li class="swiper-slide m-2">
+                  <div class="flex flex-col gap-5 bg-green-900 rounded-md p-6">
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet minima quia
+                        atque quos aperiam consequatur ut praesentium facere repudiandae ab.
+                     </p>
+                     <div class="flex items-center">
+                        <img src="./picture/im4.png" alt="im1" class="w-12 h-12 rounded-full">
+                        <div class="ml-2">
+                           <p class="text-yellow-500 uppercase ">John Atomic</p>
+                           <p>Designer</p>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-4xl ml-auto"></i>
+                     </div>
+                  </div>
+               </li>
+               <!-- imade 5 -->
+               <li class="swiper-slide m-2">
+                  <div class="flex flex-col gap-5 bg-green-900 rounded-md p-6">
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet minima quia
+                        atque quos aperiam consequatur ut praesentium facere repudiandae ab.
+                     </p>
+                     <div class="flex items-center">
+                        <img src="./picture/im5.png" alt="im1" class="w-12 h-12 rounded-full">
+                        <div class="ml-2">
+                           <p class="text-yellow-500 uppercase ">John Atomic</p>
+                           <p>Designer</p>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-4xl ml-auto"></i>
+                     </div>
+                  </div>
+               </li>
+            </ul>
+            <div class="swiper-pagination mt-4"></div>
+
+         </div>
+      </div>
+   </section>
+
+   <!-- footer -->
+   <footer class="bg-yellow-100 text-green-950 p-10 pb-10 md:pt-28 relative ">
+      <!-- newsletter -->
+      <div class="text-white flex items-center justify-center">
+         <div class="bg-green-900 px-10 pt-5 pb-10 space-y-5 rounded-md  w-[80%]">
+            <h3>
+               <span class="text-yellow-500">Subscribe</span> to our newsletter Subscribe
+            </h3>
+            <div class="flex flex-col md:flex-row gap-1">
+               <input type="email" placeholder="Your Email Address"
+                  class="w-full px-5 py-3 text-green-900 rounded-md outline-none bg-white">
+               <button
+                  class="flex items-center justify-center gap-1 bg-green-950 px-5 py-3 rounded-md hover:opacity-80 duration-300">
+                  <span>Subscrib</span>
+                  <i class="fa-solid fa-paper-plane"></i>
+               </button>
+            </div>
+         </div>
+      </div>
+      <!-- social icon -->
+      <div class="mt-16 mb-10">
+         <div class="border-b border-green-500 relative">
+            <div class="absolute top-0 transform -translate-y-1/2 left-0 right-0 max-w-3/6 mx-auto">
+               <div class="bg-yellow-100 text-lg text-center space-x-2">
+                  <i class="fa-brands fa-facebook hover:text-yellow-500 duration-300 cursor-pointer text-base"></i>
+                  <i class="fa-brands fa-x-twitter hover:text-yellow-500 duration-300 cursor-pointer text-base"></i>
+                  <i
+                     class="fa-brands fa-square-instagram hover:text-yellow-500 duration-300 cursor-pointer text-base"></i>
+                  <i class="fa-brands fa-linkedin hover:text-yellow-500 duration-300 cursor-pointer text-base"></i>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--  content -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 text-center md:text-start">
+         <!-- item 1 -->
+         <div>
+            <div class="text-7xl text-green-700 text-center inline-block">
+               <i class="fa-solid fa-leaf"></i>
+               <p class="text-xl sm:text-2xl">IndorePlants.</p>
+            </div>
+         </div>
+         <!-- item 2 -->
+         <div>
+            <p class=" mb-5 font-bold text-xl">Quick Link</p>
+            <div class="flex flex-col gap-1">
+               <a href="#">Plants</a>
+               <a href="#">Flowers</a>
+               <a href="#">Gerdening</a>
+               <a href="#">Seeds</a>
+               <a href="#">Shipping</a>
+            </div>
+         </div>
+         <!-- item 3 -->
+         <div>
+            <p class="mb-5 font-bold text-xl">Populat Services</p>
+            <div class="flex flex-col gap-1">
+               <a href="#">Tree Planting</a>
+               <a href="#">Grass Cutting</a>
+               <a href="#">Weeds Control</a>
+               <a href="#">Project</a>
+            </div>
+         </div>
+         <!-- item 4 -->
+         <div>
+            <p class="mb-5 font-bold text-xl">Contact Us</p>
+            <div class="flex flex-col gap-1">
+               <a href="#">+88 333 999 98</a>
+               <a href="#">rathanak4@gmail.com</a>
+               <a href="#">123 Tailwind Ave, CSS City, Wevland 78890, USA</a>
+               <a href="#">Project</a>
+            </div>
+         </div>
+      </div>
+      <!-- copyright -->
+      <div>
+         <p class="text-center mt-10 opacity-50">Copyright &copy; 2025 Rathanak, All right reserved.</p>
+      </div>
+      <!--  floral image -->
+      <div class="absolute bottom-0 left-0 opacity-20 pointer-events-none">
+         <img src="./picture/floral.png" alt="image" class="w-ful lg:w-1/2">
+      </div>
+   </footer>
+
+   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+   <script>
+      const swiper = new Swiper('.swiper', {
+         loop: true,
+         grabCursor: true,
+         simulateTouch: true,
+
+         autoplay: {
+            delay: 2500, // 2.5 seconds
+            disableOnInteraction: false,
+            pauseOnMouseEnter: true, // stops when mouse hovers
+         },
+
+         pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+         },
+
+         navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+         },
+         breakpoints: {
+            640: {
+               slidesPerView: 1
+            },
+            768: {
+               slidesPerView: 2
+            },
+            1024: {
+               slidesPerView: 3
+            },
+         }
+      });
+   </script>
+   <script>
+      const menuIcon = document.getElementById("hamburgeri");
+      const mobileMenu = document.getElementById("mobile-menu");
+      const closeBtn = document.getElementById("closeMobile");
+
+      menuIcon.addEventListener("click", () => {
+         mobileMenu.classList.remove("translate-x-full");
+      });
+
+      closeBtn.addEventListener("click", () => {
+         mobileMenu.classList.add("translate-x-full");
+      });
+
+      // Optional: close on link click
+      document.querySelectorAll("#mobile-menu a").forEach(link => {
+         link.addEventListener("click", () => {
+            mobileMenu.classList.add("translate-x-full");
+         });
+      });
+   </script>
+
+</body>
+</html>
